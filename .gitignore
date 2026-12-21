@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+solvency_data.db
+solvency_error.log
+*.xlsm
+*.xlsx
+*.docx
+*.pdf
